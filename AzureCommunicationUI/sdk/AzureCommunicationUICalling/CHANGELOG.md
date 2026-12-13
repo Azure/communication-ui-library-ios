@@ -9,7 +9,7 @@
 - Handle the Calling SDK's explicit-consent capability reason, and unknown future capability reasons, without terminating the application.
 
 ### Other Changes
-- Use AzureCommunicationCalling 3.0.1 or later from [SwiftPM-AzureCommunicationCalling](https://github.com/Azure/SwiftPM-AzureCommunicationCalling) and AzureCommunicationCommon 1.3.8 or later.
+- Use AzureCommunicationCalling 3.0.2 or later from [SwiftPM-AzureCommunicationCalling](https://github.com/Azure/SwiftPM-AzureCommunicationCalling) and AzureCommunicationCommon 1.3.8 or later.
 - CocoaPods distribution ends with version 2.0.1 because CocoaPods trunk is read-only from December 2, 2026. Xcode 26.4 or later is required.
 
 ## 2.0.1 (2026-09-23)

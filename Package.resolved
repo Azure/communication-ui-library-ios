@@ -14,8 +14,8 @@
       "kind" : "remoteSourceControl",
       "location" : "https://github.com/Azure/SwiftPM-AzureCommunicationCalling.git",
       "state" : {
-        "revision" : "a02f648d808539e1e4fe2228040c71ea148d6f4b",
-        "version" : "3.0.1"
+        "revision" : "7676b539ad754bee91f87f4c541c3973530ee789",
+        "version" : "3.0.2"
       }
     },
     {
