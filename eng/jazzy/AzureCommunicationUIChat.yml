@@ -11,8 +11,8 @@ output: ../../build/jazzy/AzureCommunicationUIChat
 clean: true
 sdk: iphonesimulator
 xcodebuild_arguments:
-  - "-workspace"
-  - "../../AzureCommunicationUI/AzureCommunicationUIChat.xcworkspace"
+  - "-project"
+  - "../../AzureCommunicationUI/sdk/AzureCommunicationUIChat/AzureCommunicationUIChat.xcodeproj"
   - "-scheme"
   - "AzureCommunicationUIChat"
   - "-sdk"

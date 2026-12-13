@@ -7,7 +7,8 @@
 	objects = {
 
 /* Begin PBXBuildFile section */
-		3C8A38C00C940E491F39B0A2 /* Pods_AzureCommunicationUIChat.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = A63BF349E7BC31AD5300412A /* Pods_AzureCommunicationUIChat.framework */; };
+		03C1B5A4396478752A2CC4D2 /* AzureCore in Frameworks */ = {isa = PBXBuildFile; productRef = 1D4E9387E48E0FBBF40680EE /* AzureCore */; };
+		101F54A12A52EADEB397EA26 /* FluentUI in Frameworks */ = {isa = PBXBuildFile; productRef = BEC218DAAD3E28EFDEB11861 /* FluentUI */; };
 		50370C6528EB542100ACD234 /* RepositoryReducer.swift in Sources */ = {isa = PBXBuildFile; fileRef = 50370C6428EB542100ACD234 /* RepositoryReducer.swift */; };
 		50370C6928EB544400ACD234 /* RepositoryAction.swift in Sources */ = {isa = PBXBuildFile; fileRef = 50370C6828EB544400ACD234 /* RepositoryAction.swift */; };
 		50370CB928EB5DBE00ACD234 /* LoggerMocking.swift in Sources */ = {isa = PBXBuildFile; fileRef = 50370CB828EB5DBE00ACD234 /* LoggerMocking.swift */; };
@@ -129,6 +130,7 @@
 		521A024528FE1E8D002CAD8E /* TypingParticipantsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 521A024328FE1E8D002CAD8E /* TypingParticipantsView.swift */; };
 		6956EB16291341B0003CCC7E /* ReadReceiptInfoModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6956EB15291341B0003CCC7E /* ReadReceiptInfoModel.swift */; };
 		69FEF0822909D68500F54FC4 /* StringExtension.swift in Sources */ = {isa = PBXBuildFile; fileRef = 69FEF0812909D68500F54FC4 /* StringExtension.swift */; };
+		730EF0DB32FFC7DF54177D2B /* AzureCommunicationCommon in Frameworks */ = {isa = PBXBuildFile; productRef = 064FBEC31E1F5D99F3400703 /* AzureCommunicationCommon */; };
 		756F59672965DAD100BAFBF7 /* Reducer.swift in Sources */ = {isa = PBXBuildFile; fileRef = 756F59652965DAD100BAFBF7 /* Reducer.swift */; };
 		756F59682965DAD100BAFBF7 /* StringConstants.swift in Sources */ = {isa = PBXBuildFile; fileRef = 756F59662965DAD100BAFBF7 /* StringConstants.swift */; };
 		756F596C2965E65F00BAFBF7 /* Middleware.swift in Sources */ = {isa = PBXBuildFile; fileRef = 756F596B2965E65F00BAFBF7 /* Middleware.swift */; };
@@ -149,7 +151,7 @@
 		7589CE2829776B9F0092AE38 /* EnvironmentValuesExtension.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7589CE2629776B9F0092AE38 /* EnvironmentValuesExtension.swift */; };
 		7589CE2C29776EAC0092AE38 /* LocalizationOptions.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7589CE2B29776EAC0092AE38 /* LocalizationOptions.swift */; };
 		7589CE2E29776FD70092AE38 /* BaseLocalizationProviderProtocol.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7589CE2D29776FD70092AE38 /* BaseLocalizationProviderProtocol.swift */; };
-		85D6F5E7707CE2A8E51E5451 /* Pods_AzureCommunicationUIChat_AzureCommunicationUIChatTests.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 1B9C157344D512A9F069F9CC /* Pods_AzureCommunicationUIChat_AzureCommunicationUIChatTests.framework */; };
+		78497E163D50A55EA47AAB88 /* AzureCommunicationChat in Frameworks */ = {isa = PBXBuildFile; productRef = A16F73E27E67A4A5F51EAA24 /* AzureCommunicationChat */; };
 		A88000ED29070F790076B0E2 /* HtmlMessageView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A88000EC29070F790076B0E2 /* HtmlMessageView.swift */; };
 		A8BB978028F770FE008142DB /* SystemMessageView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A8BB977F28F770FE008142DB /* SystemMessageView.swift */; };
 		BD1A6A3C28ECDEAE005E0B70 /* MessageListView.swift in Sources */ = {isa = PBXBuildFile; fileRef = BD1A6A3B28ECDEAE005E0B70 /* MessageListView.swift */; };
@@ -180,7 +182,6 @@
 /* End PBXContainerItemProxy section */
 
 /* Begin PBXFileReference section */
-		1B9C157344D512A9F069F9CC /* Pods_AzureCommunicationUIChat_AzureCommunicationUIChatTests.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = Pods_AzureCommunicationUIChat_AzureCommunicationUIChatTests.framework; sourceTree = BUILT_PRODUCTS_DIR; };
 		50370C6428EB542100ACD234 /* RepositoryReducer.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RepositoryReducer.swift; sourceTree = "<group>"; };
 		50370C6628EB543200ACD234 /* RepositoryState.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RepositoryState.swift; sourceTree = "<group>"; };
 		50370C6828EB544400ACD234 /* RepositoryAction.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RepositoryAction.swift; sourceTree = "<group>"; };
@@ -303,7 +304,6 @@
 		521A023F28FE1E47002CAD8E /* TypingParticipantAvatarGroupContainer.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = TypingParticipantAvatarGroupContainer.swift; sourceTree = "<group>"; };
 		521A024228FE1E8C002CAD8E /* TypingParticipantsViewModel.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = TypingParticipantsViewModel.swift; sourceTree = "<group>"; };
 		521A024328FE1E8D002CAD8E /* TypingParticipantsView.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = TypingParticipantsView.swift; sourceTree = "<group>"; };
-		5BE15140BA042B0F23F23BE3 /* Pods-AzureCommunicationUIChat-AzureCommunicationUIChatTests.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-AzureCommunicationUIChat-AzureCommunicationUIChatTests.release.xcconfig"; path = "Target Support Files/Pods-AzureCommunicationUIChat-AzureCommunicationUIChatTests/Pods-AzureCommunicationUIChat-AzureCommunicationUIChatTests.release.xcconfig"; sourceTree = "<group>"; };
 		6956EB15291341B0003CCC7E /* ReadReceiptInfoModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ReadReceiptInfoModel.swift; sourceTree = "<group>"; };
 		69FEF0812909D68500F54FC4 /* StringExtension.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StringExtension.swift; sourceTree = "<group>"; };
 		756F59652965DAD100BAFBF7 /* Reducer.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = Reducer.swift; sourceTree = "<group>"; };
@@ -326,8 +326,6 @@
 		7589CE2629776B9F0092AE38 /* EnvironmentValuesExtension.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = EnvironmentValuesExtension.swift; sourceTree = "<group>"; };
 		7589CE2B29776EAC0092AE38 /* LocalizationOptions.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = LocalizationOptions.swift; sourceTree = "<group>"; };
 		7589CE2D29776FD70092AE38 /* BaseLocalizationProviderProtocol.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BaseLocalizationProviderProtocol.swift; sourceTree = "<group>"; };
-		78EED6E1D0BF91A2966AC0C7 /* Pods-AzureCommunicationUIChat.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-AzureCommunicationUIChat.debug.xcconfig"; path = "Target Support Files/Pods-AzureCommunicationUIChat/Pods-AzureCommunicationUIChat.debug.xcconfig"; sourceTree = "<group>"; };
-		A63BF349E7BC31AD5300412A /* Pods_AzureCommunicationUIChat.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = Pods_AzureCommunicationUIChat.framework; sourceTree = BUILT_PRODUCTS_DIR; };
 		A88000EC29070F790076B0E2 /* HtmlMessageView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HtmlMessageView.swift; sourceTree = "<group>"; };
 		A8BB977F28F770FE008142DB /* SystemMessageView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SystemMessageView.swift; sourceTree = "<group>"; };
 		BD1A6A3B28ECDEAE005E0B70 /* MessageListView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MessageListView.swift; sourceTree = "<group>"; };
@@ -344,8 +342,6 @@
 		BDB1B8C928F8A2940000300F /* IconButtonViewModel.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = IconButtonViewModel.swift; sourceTree = "<group>"; };
 		BDB1B8CD28F8A91A0000300F /* Icon.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = Icon.swift; sourceTree = "<group>"; };
 		BDB1B8D528F8C8D30000300F /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
-		BECFADBDC7D74929D47C8991 /* Pods-AzureCommunicationUIChat.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-AzureCommunicationUIChat.release.xcconfig"; path = "Target Support Files/Pods-AzureCommunicationUIChat/Pods-AzureCommunicationUIChat.release.xcconfig"; sourceTree = "<group>"; };
-		BFC0C6F04FC967AAE75719FF /* Pods-AzureCommunicationUIChat-AzureCommunicationUIChatTests.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-AzureCommunicationUIChat-AzureCommunicationUIChatTests.debug.xcconfig"; path = "Target Support Files/Pods-AzureCommunicationUIChat-AzureCommunicationUIChatTests/Pods-AzureCommunicationUIChat-AzureCommunicationUIChatTests.debug.xcconfig"; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -353,7 +349,10 @@
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				3C8A38C00C940E491F39B0A2 /* Pods_AzureCommunicationUIChat.framework in Frameworks */,
+				78497E163D50A55EA47AAB88 /* AzureCommunicationChat in Frameworks */,
+				730EF0DB32FFC7DF54177D2B /* AzureCommunicationCommon in Frameworks */,
+				03C1B5A4396478752A2CC4D2 /* AzureCore in Frameworks */,
+				101F54A12A52EADEB397EA26 /* FluentUI in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -362,7 +361,6 @@
 			buildActionMask = 2147483647;
 			files = (
 				50CB81CB28C26E0C00680566 /* AzureCommunicationUIChat.framework in Frameworks */,
-				85D6F5E7707CE2A8E51E5451 /* Pods_AzureCommunicationUIChat_AzureCommunicationUIChatTests.framework in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -384,8 +382,6 @@
 				50CB81C428C26E0C00680566 /* Sources */,
 				50CB81CE28C26E0C00680566 /* Tests */,
 				50CB81C328C26E0C00680566 /* Products */,
-				9D8BF2E46CAA862B4F8E87A8 /* Pods */,
-				C884FFA6D806A9785DA1CF26 /* Frameworks */,
 			);
 			sourceTree = "<group>";
 		};
@@ -862,18 +858,6 @@
 			path = ../AzureCommunicationUICommon/Sources/AzureCommunicationUICommon;
 			sourceTree = SOURCE_ROOT;
 		};
-		9D8BF2E46CAA862B4F8E87A8 /* Pods */ = {
-			isa = PBXGroup;
-			children = (
-				78EED6E1D0BF91A2966AC0C7 /* Pods-AzureCommunicationUIChat.debug.xcconfig */,
-				BECFADBDC7D74929D47C8991 /* Pods-AzureCommunicationUIChat.release.xcconfig */,
-				BFC0C6F04FC967AAE75719FF /* Pods-AzureCommunicationUIChat-AzureCommunicationUIChatTests.debug.xcconfig */,
-				5BE15140BA042B0F23F23BE3 /* Pods-AzureCommunicationUIChat-AzureCommunicationUIChatTests.release.xcconfig */,
-			);
-			name = Pods;
-			path = ../../Pods;
-			sourceTree = "<group>";
-		};
 		A8BB978228F77185008142DB /* Message */ = {
 			isa = PBXGroup;
 			children = (
@@ -902,15 +886,6 @@
 			path = Button;
 			sourceTree = "<group>";
 		};
-		C884FFA6D806A9785DA1CF26 /* Frameworks */ = {
-			isa = PBXGroup;
-			children = (
-				A63BF349E7BC31AD5300412A /* Pods_AzureCommunicationUIChat.framework */,
-				1B9C157344D512A9F069F9CC /* Pods_AzureCommunicationUIChat_AzureCommunicationUIChatTests.framework */,
-			);
-			name = Frameworks;
-			sourceTree = "<group>";
-		};
 /* End PBXGroup section */
 
 /* Begin PBXHeadersBuildPhase section */
@@ -928,7 +903,6 @@
 			isa = PBXNativeTarget;
 			buildConfigurationList = 50CB81D428C26E0C00680566 /* Build configuration list for PBXNativeTarget "AzureCommunicationUIChat" */;
 			buildPhases = (
-				9E7A3983FEB431C515FAFFDA /* [CP] Check Pods Manifest.lock */,
 				50CB81BD28C26E0C00680566 /* Headers */,
 				50CB81E828C270D500680566 /* SwiftLint */,
 				50CB81BE28C26E0C00680566 /* Sources */,
@@ -940,6 +914,12 @@
 			dependencies = (
 			);
 			name = AzureCommunicationUIChat;
+			packageProductDependencies = (
+				A16F73E27E67A4A5F51EAA24 /* AzureCommunicationChat */,
+				064FBEC31E1F5D99F3400703 /* AzureCommunicationCommon */,
+				1D4E9387E48E0FBBF40680EE /* AzureCore */,
+				BEC218DAAD3E28EFDEB11861 /* FluentUI */,
+			);
 			productName = AzureCommunicationUIChat;
 			productReference = 50CB81C228C26E0C00680566 /* AzureCommunicationUIChat.framework */;
 			productType = "com.apple.product-type.framework";
@@ -948,12 +928,10 @@
 			isa = PBXNativeTarget;
 			buildConfigurationList = 50CB81D728C26E0C00680566 /* Build configuration list for PBXNativeTarget "AzureCommunicationUIChatTests" */;
 			buildPhases = (
-				33EA39F8A98F0E641992FE02 /* [CP] Check Pods Manifest.lock */,
 				50CB81E928C273DF00680566 /* SwiftLint */,
 				50CB81C628C26E0C00680566 /* Sources */,
 				50CB81C728C26E0C00680566 /* Frameworks */,
 				50CB81C828C26E0C00680566 /* Resources */,
-				56538A4450CAC20EBCE1E054 /* [CP] Embed Pods Frameworks */,
 			);
 			buildRules = (
 			);
@@ -993,6 +971,12 @@
 				Base,
 			);
 			mainGroup = 50CB81B828C26E0B00680566;
+			packageReferences = (
+				D5B747602DDB23C2AC5D6D13 /* XCRemoteSwiftPackageReference "SwiftPM-AzureCommunicationChat" */,
+				F00093775183814AB893F8DB /* XCRemoteSwiftPackageReference "SwiftPM-AzureCommunicationCommon" */,
+				AEC5AF0154AD7819A648A322 /* XCRemoteSwiftPackageReference "SwiftPM-AzureCore" */,
+				2831A2D0A9B126F87CF7AC00 /* XCRemoteSwiftPackageReference "fluentui-apple" */,
+			);
 			productRefGroup = 50CB81C328C26E0C00680566 /* Products */;
 			projectDirPath = "";
 			projectRoot = "";
@@ -1023,28 +1007,6 @@
 /* End PBXResourcesBuildPhase section */
 
 /* Begin PBXShellScriptBuildPhase section */
-		33EA39F8A98F0E641992FE02 /* [CP] Check Pods Manifest.lock */ = {
-			isa = PBXShellScriptBuildPhase;
-			buildActionMask = 2147483647;
-			files = (
-			);
-			inputFileListPaths = (
-			);
-			inputPaths = (
-				"${PODS_PODFILE_DIR_PATH}/Podfile.lock",
-				"${PODS_ROOT}/Manifest.lock",
-			);
-			name = "[CP] Check Pods Manifest.lock";
-			outputFileListPaths = (
-			);
-			outputPaths = (
-				"$(DERIVED_FILE_DIR)/Pods-AzureCommunicationUIChat-AzureCommunicationUIChatTests-checkManifestLockResult.txt",
-			);
-			runOnlyForDeploymentPostprocessing = 0;
-			shellPath = /bin/sh;
-			shellScript = "diff \"${PODS_PODFILE_DIR_PATH}/Podfile.lock\" \"${PODS_ROOT}/Manifest.lock\" > /dev/null\nif [ $? != 0 ] ; then\n    # print error to STDERR\n    echo \"error: The sandbox is not in sync with the Podfile.lock. Run 'pod install' or update your CocoaPods installation.\" >&2\n    exit 1\nfi\n# This output is used by Xcode 'outputs' to avoid re-running this script phase.\necho \"SUCCESS\" > \"${SCRIPT_OUTPUT_FILE_0}\"\n";
-			showEnvVarsInLog = 0;
-		};
 		50CB81E828C270D500680566 /* SwiftLint */ = {
 			isa = PBXShellScriptBuildPhase;
 			alwaysOutOfDate = 1;
@@ -1062,7 +1024,7 @@
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 			shellPath = /bin/sh;
-			shellScript = "if [ -f \"${PODS_ROOT}/SwiftLint/swiftlint\" ]; then\n\n    ${PODS_ROOT}/SwiftLint/swiftlint lint Sources ../common/CallingAndChat/Sources ../common/Core/Sources --strict --config ../../.swiftlint.yml\n    \nelse \n       echo \"warning: SwiftLint not installed in Pods!\"\nfi\n\n";
+			shellScript = "export PATH=\"$PATH:/opt/homebrew/bin:/usr/local/bin:$HOME/.mint/bin\"\nif ! command -v swiftlint >/dev/null 2>&1; then\n  echo \"warning: SwiftLint not installed, see docs/contributing-guide.md\"\n  exit 0\nfi\nSWIFTLINT_VERSION=$(swiftlint version)\nOLDEST=$(printf '%s\\n%s\\n' 0.53.0 \"$SWIFTLINT_VERSION\" | sort -t . -k1,1n -k2,2n -k3,3n | head -1)\nif [ \"$OLDEST\" != \"0.53.0\" ]; then\n  echo \"warning: SwiftLint $SWIFTLINT_VERSION is older than 0.53.0, skipping lint\"\n  exit 0\nfi\nswiftlint lint --strict --config ../../.swiftlint.yml Sources\n";
 		};
 		50CB81E928C273DF00680566 /* SwiftLint */ = {
 			isa = PBXShellScriptBuildPhase;
@@ -1080,46 +1042,7 @@
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 			shellPath = /bin/sh;
-			shellScript = "${PODS_ROOT}/SwiftLint/swiftlint lint Tests ../common/CallingAndChat/Tests ../common/Core/Tests --strict --config ../../.swiftlint-tests.yml\n";
-		};
-		56538A4450CAC20EBCE1E054 /* [CP] Embed Pods Frameworks */ = {
-			isa = PBXShellScriptBuildPhase;
-			buildActionMask = 2147483647;
-			files = (
-			);
-			inputFileListPaths = (
-				"${PODS_ROOT}/Target Support Files/Pods-AzureCommunicationUIChat-AzureCommunicationUIChatTests/Pods-AzureCommunicationUIChat-AzureCommunicationUIChatTests-frameworks-${CONFIGURATION}-input-files.xcfilelist",
-			);
-			name = "[CP] Embed Pods Frameworks";
-			outputFileListPaths = (
-				"${PODS_ROOT}/Target Support Files/Pods-AzureCommunicationUIChat-AzureCommunicationUIChatTests/Pods-AzureCommunicationUIChat-AzureCommunicationUIChatTests-frameworks-${CONFIGURATION}-output-files.xcfilelist",
-			);
-			runOnlyForDeploymentPostprocessing = 0;
-			shellPath = /bin/sh;
-			shellScript = "\"${PODS_ROOT}/Target Support Files/Pods-AzureCommunicationUIChat-AzureCommunicationUIChatTests/Pods-AzureCommunicationUIChat-AzureCommunicationUIChatTests-frameworks.sh\"\n";
-			showEnvVarsInLog = 0;
-		};
-		9E7A3983FEB431C515FAFFDA /* [CP] Check Pods Manifest.lock */ = {
-			isa = PBXShellScriptBuildPhase;
-			buildActionMask = 2147483647;
-			files = (
-			);
-			inputFileListPaths = (
-			);
-			inputPaths = (
-				"${PODS_PODFILE_DIR_PATH}/Podfile.lock",
-				"${PODS_ROOT}/Manifest.lock",
-			);
-			name = "[CP] Check Pods Manifest.lock";
-			outputFileListPaths = (
-			);
-			outputPaths = (
-				"$(DERIVED_FILE_DIR)/Pods-AzureCommunicationUIChat-checkManifestLockResult.txt",
-			);
-			runOnlyForDeploymentPostprocessing = 0;
-			shellPath = /bin/sh;
-			shellScript = "diff \"${PODS_PODFILE_DIR_PATH}/Podfile.lock\" \"${PODS_ROOT}/Manifest.lock\" > /dev/null\nif [ $? != 0 ] ; then\n    # print error to STDERR\n    echo \"error: The sandbox is not in sync with the Podfile.lock. Run 'pod install' or update your CocoaPods installation.\" >&2\n    exit 1\nfi\n# This output is used by Xcode 'outputs' to avoid re-running this script phase.\necho \"SUCCESS\" > \"${SCRIPT_OUTPUT_FILE_0}\"\n";
-			showEnvVarsInLog = 0;
+			shellScript = "export PATH=\"$PATH:/opt/homebrew/bin:/usr/local/bin:$HOME/.mint/bin\"\nif ! command -v swiftlint >/dev/null 2>&1; then\n  echo \"warning: SwiftLint not installed, see docs/contributing-guide.md\"\n  exit 0\nfi\nSWIFTLINT_VERSION=$(swiftlint version)\nOLDEST=$(printf '%s\\n%s\\n' 0.53.0 \"$SWIFTLINT_VERSION\" | sort -t . -k1,1n -k2,2n -k3,3n | head -1)\nif [ \"$OLDEST\" != \"0.53.0\" ]; then\n  echo \"warning: SwiftLint $SWIFTLINT_VERSION is older than 0.53.0, skipping lint\"\n  exit 0\nfi\nswiftlint lint --strict --config ../../.swiftlint-tests.yml Tests\n";
 		};
 /* End PBXShellScriptBuildPhase section */
 
@@ -1356,7 +1279,7 @@
 				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
 				GCC_WARN_UNUSED_FUNCTION = YES;
 				GCC_WARN_UNUSED_VARIABLE = YES;
-				IPHONEOS_DEPLOYMENT_TARGET = 14.0;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
 				MARKETING_VERSION = 1.0.0;
 				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
 				MTL_FAST_MATH = YES;
@@ -1415,7 +1338,7 @@
 				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
 				GCC_WARN_UNUSED_FUNCTION = YES;
 				GCC_WARN_UNUSED_VARIABLE = YES;
-				IPHONEOS_DEPLOYMENT_TARGET = 14.0;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
 				MARKETING_VERSION = 1.0.0;
 				MTL_ENABLE_DEBUG_INFO = NO;
 				MTL_FAST_MATH = YES;
@@ -1430,7 +1353,6 @@
 		};
 		50CB81D528C26E0C00680566 /* Debug */ = {
 			isa = XCBuildConfiguration;
-			baseConfigurationReference = 78EED6E1D0BF91A2966AC0C7 /* Pods-AzureCommunicationUIChat.debug.xcconfig */;
 			buildSettings = {
 				CLANG_ENABLE_MODULES = YES;
 				CODE_SIGN_STYLE = Automatic;
@@ -1464,7 +1386,6 @@
 		};
 		50CB81D628C26E0C00680566 /* Release */ = {
 			isa = XCBuildConfiguration;
-			baseConfigurationReference = BECFADBDC7D74929D47C8991 /* Pods-AzureCommunicationUIChat.release.xcconfig */;
 			buildSettings = {
 				CLANG_ENABLE_MODULES = YES;
 				CODE_SIGN_STYLE = Automatic;
@@ -1497,7 +1418,6 @@
 		};
 		50CB81D828C26E0C00680566 /* Debug */ = {
 			isa = XCBuildConfiguration;
-			baseConfigurationReference = BFC0C6F04FC967AAE75719FF /* Pods-AzureCommunicationUIChat-AzureCommunicationUIChatTests.debug.xcconfig */;
 			buildSettings = {
 				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = YES;
 				CODE_SIGN_STYLE = Automatic;
@@ -1516,7 +1436,6 @@
 		};
 		50CB81D928C26E0C00680566 /* Release */ = {
 			isa = XCBuildConfiguration;
-			baseConfigurationReference = 5BE15140BA042B0F23F23BE3 /* Pods-AzureCommunicationUIChat-AzureCommunicationUIChatTests.release.xcconfig */;
 			buildSettings = {
 				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = YES;
 				CODE_SIGN_STYLE = Automatic;
@@ -1564,6 +1483,64 @@
 			defaultConfigurationName = Release;
 		};
 /* End XCConfigurationList section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		2831A2D0A9B126F87CF7AC00 /* XCRemoteSwiftPackageReference "fluentui-apple" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/microsoft/fluentui-apple.git";
+			requirement = {
+				kind = exactVersion;
+				version = 0.10.0;
+			};
+		};
+		AEC5AF0154AD7819A648A322 /* XCRemoteSwiftPackageReference "SwiftPM-AzureCore" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/Azure/SwiftPM-AzureCore.git";
+			requirement = {
+				kind = exactVersion;
+				version = "1.0.0-beta.16";
+			};
+		};
+		D5B747602DDB23C2AC5D6D13 /* XCRemoteSwiftPackageReference "SwiftPM-AzureCommunicationChat" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/Azure/SwiftPM-AzureCommunicationChat.git";
+			requirement = {
+				kind = exactVersion;
+				version = 1.3.7;
+			};
+		};
+		F00093775183814AB893F8DB /* XCRemoteSwiftPackageReference "SwiftPM-AzureCommunicationCommon" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/Azure/SwiftPM-AzureCommunicationCommon.git";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 1.2.0;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		064FBEC31E1F5D99F3400703 /* AzureCommunicationCommon */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = F00093775183814AB893F8DB /* XCRemoteSwiftPackageReference "SwiftPM-AzureCommunicationCommon" */;
+			productName = AzureCommunicationCommon;
+		};
+		1D4E9387E48E0FBBF40680EE /* AzureCore */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = AEC5AF0154AD7819A648A322 /* XCRemoteSwiftPackageReference "SwiftPM-AzureCore" */;
+			productName = AzureCore;
+		};
+		A16F73E27E67A4A5F51EAA24 /* AzureCommunicationChat */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = D5B747602DDB23C2AC5D6D13 /* XCRemoteSwiftPackageReference "SwiftPM-AzureCommunicationChat" */;
+			productName = AzureCommunicationChat;
+		};
+		BEC218DAAD3E28EFDEB11861 /* FluentUI */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 2831A2D0A9B126F87CF7AC00 /* XCRemoteSwiftPackageReference "fluentui-apple" */;
+			productName = FluentUI;
+		};
+/* End XCSwiftPackageProductDependency section */
 	};
 	rootObject = 50CB81B928C26E0B00680566 /* Project object */;
 }

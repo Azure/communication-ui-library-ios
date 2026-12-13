@@ -26,7 +26,7 @@ Here are the steps to start and develop inside iOS Mobile UI Library repo.
 3. Open `AzureCommunicationUI/AzureCommunicationUI.xcworkspace`. It contains the demo app, which uses the `AzureCommunicationUICalling` Swift package from the repository root (`Package.swift`). Xcode resolves all dependencies with Swift Package Manager.
 4. Hit `⌘+R` to start running.
 
-`AzureCommunicationUIChat` is no longer actively developed and still uses CocoaPods: run `pod install` in the `AzureCommunicationUI` folder and open `AzureCommunicationUIChat.xcworkspace`.
+`AzureCommunicationUIChat` is no longer actively developed. To build it, open `AzureCommunicationUI/sdk/AzureCommunicationUIChat/AzureCommunicationUIChat.xcodeproj`; Xcode resolves its dependencies with Swift Package Manager.
 
 ### Running a Sample
 

@@ -7,7 +7,7 @@ Azure Communication [UI Mobile Library](https://docs.microsoft.com/en-us/azure/c
 ## Prerequisites
 
 * An Azure account with an active subscription. [Create an account for free](https://azure.microsoft.com/free/?WT.mc_id=A261C142F).
-* A Mac running [Xcode](https://go.microsoft.com/fwLink/p/?LinkID=266532) 26.4 or later, along with a valid developer certificate installed into your Keychain. The Calling library is installed with Swift Package Manager; the Chat library uses [CocoaPods](https://cocoapods.org/).
+* A Mac running [Xcode](https://go.microsoft.com/fwLink/p/?LinkID=266532) 26.4 or later, along with a valid developer certificate installed into your Keychain. Dependencies are installed with Swift Package Manager.
 * A deployed Communication Services resource. Create a [Communication Services resource](https://docs.microsoft.com/azure/communication-services/quickstarts/create-communication-resource).
 * Azure Communication Services Token. [See example](https://docs.microsoft.com/en-us/azure/communication-services/quickstarts/identity/quick-create-identity).
 
