@@ -32,6 +32,10 @@ The sample app is a native iOS application developed using both SwiftUI and UIKi
       - `roomCallRole`: the type of role used to join a room call meeting
       - `aadToken`: the AAD token for Calling
       - `participantMRIs`: the MRIs for remote participants to dial
+   - for Chat:
+      - `userId`: the ID of the local user for Chat
+      - `threadId`: the ID of chat thread for Chat
+      - `endpointUrl`: the URL of where the chat endpoint should be
 
     ![EnvConfig](/docs/images/EnvConfig.png)
 
@@ -46,7 +50,7 @@ The sample app is a native iOS application developed using both SwiftUI and UIKi
 
 ### Run Sample
 
-1. Open the `AzureCommunicationUI/AzureCommunicationUI.xcworkspace` file. Xcode resolves the Swift packages, including the local `AzureCommunicationUICalling` package from the repository root.
+1. Open the `AzureCommunicationUI/AzureCommunicationUI.xcworkspace` file. Xcode resolves the Swift packages, including the local `AzureCommunicationUICalling` package from the repository root, and builds `AzureCommunicationUIChat` from its project, which the demo app references.
 2. Select `AzureCommunicationUIDemoApp` scheme and target at any iOS simulator/device.
 3. Hit `Run` or `⌘+R` to start running.
 
