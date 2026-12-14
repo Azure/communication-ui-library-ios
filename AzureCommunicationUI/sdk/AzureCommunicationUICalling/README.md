@@ -42,7 +42,7 @@ targets: [
 ]
 ```
 
-The package brings in [AzureCommunicationCalling](https://github.com/Azure/SwiftPM-AzureCommunicationCalling) 3.0.1 or later, [AzureCommunicationCommon](https://github.com/Azure/SwiftPM-AzureCommunicationCommon), [AzureCore](https://github.com/Azure/SwiftPM-AzureCore) and [FluentUI](https://github.com/microsoft/fluentui-apple).
+The package brings in [AzureCommunicationCalling](https://github.com/Azure/SwiftPM-AzureCommunicationCalling) 3.0.2 or later, [AzureCommunicationCommon](https://github.com/Azure/SwiftPM-AzureCommunicationCommon), [AzureCore](https://github.com/Azure/SwiftPM-AzureCore) and [FluentUI](https://github.com/microsoft/fluentui-apple).
 
 ### Using CocoaPods (2.0.1 and earlier)
 
