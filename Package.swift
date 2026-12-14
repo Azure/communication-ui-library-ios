@@ -55,7 +55,6 @@ let package = Package(
             exclude: [
                 "AzureCommunicationUIChat",
                 "\(callingPath)/Tests",
-                "\(callingPath)/AzureCommunicationUICalling.podspec",
                 "\(callingPath)/CHANGELOG.md",
                 "\(callingPath)/README.md",
                 "\(callingPath)/manual-installation.md",
