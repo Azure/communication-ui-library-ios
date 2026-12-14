@@ -1,0 +1,85 @@
+# CodeQL advanced setup.
+#
+# Swift cannot be built by CodeQL's autobuild: the libraries are iOS-only and depend on Swift packages, which
+# `xcodebuild -target` (used by autobuild) does not build. This workflow builds the demo app scheme, which compiles
+# AzureCommunicationUICalling, AzureCommunicationUIChat and the demo app, with explicit xcodebuild commands.
+#
+# Requires CodeQL default setup to be disabled for the repository (Settings > Code security > CodeQL analysis);
+# results from this workflow are rejected while default setup is enabled.
+
+name: "CodeQL"
+
+on:
+  push:
+    branches: [ "main", "develop" ]
+  pull_request:
+    branches: [ "main", "develop" ]
+  schedule:
+    - cron: "27 6 * * 1"
+
+permissions:
+  contents: read
+
+jobs:
+  analyze:
+    name: Analyze (${{ matrix.language }})
+    runs-on: ${{ matrix.runs-on }}
+    timeout-minutes: 120
+    permissions:
+      security-events: write
+      packages: read
+      actions: read
+      contents: read
+
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - language: python
+            build-mode: none
+            runs-on: ubuntu-latest
+          - language: swift
+            build-mode: manual
+            runs-on: macos-26
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      # AzureCommunicationCalling 3.x binaries are built with Swift 6.3, which needs Xcode 26.4 or later.
+      - name: Select Xcode
+        if: matrix.language == 'swift'
+        run: |
+          set -euo pipefail
+          XCODE=$(ls -d /Applications/Xcode_26*.app | sort -V | tail -1)
+          sudo xcode-select -s "$XCODE/Contents/Developer"
+          xcodebuild -version
+
+      - name: Initialize CodeQL
+        uses: github/codeql-action/init@v4
+        with:
+          languages: ${{ matrix.language }}
+          build-mode: ${{ matrix.build-mode }}
+
+      # Builds AzureCommunicationUICalling (local Swift package), AzureCommunicationUIChat (project referenced by the
+      # demo app) and the demo app. Compilation caching and the integrated driver are disabled so CodeQL can trace
+      # every Swift compilation, as autobuild does.
+      - name: Build Swift code
+        if: matrix.language == 'swift'
+        run: |
+          set -euo pipefail
+          xcodebuild build \
+            -workspace AzureCommunicationUI/AzureCommunicationUI.xcworkspace \
+            -scheme AzureCommunicationUIDemoApp \
+            -configuration Debug \
+            -destination "generic/platform=iOS Simulator" \
+            -derivedDataPath "$RUNNER_TEMP/DerivedData" \
+            CODE_SIGNING_ALLOWED=NO \
+            COMPILATION_CACHE_ENABLE_CACHING=NO \
+            SWIFT_ENABLE_COMPILE_CACHE=NO \
+            SWIFT_USE_INTEGRATED_DRIVER=NO
+
+      - name: Perform CodeQL Analysis
+        uses: github/codeql-action/analyze@v4
+        with:
+          category: "/language:${{ matrix.language }}"
