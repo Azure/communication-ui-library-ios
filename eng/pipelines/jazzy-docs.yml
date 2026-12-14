@@ -49,12 +49,8 @@ jobs:
       #    archivePath: '$(Pipeline.Workspace)/communication-ui-library-ios/build'
       #    signingOption: nosign
     # 3. generate Jazzy docs and replace it in fucntion app  
-      - script: |
-            jazzy -version
-            cd $(Pipeline.Workspace)/communication-ui-library-ios/AzureCommunicationUI
-            pod repo update
-            pod install
-        displayName: "3.1 pod install (AzureCommunicationUIChat)"
+      - script: jazzy -version
+        displayName: "3.1 Jazzy version"
       - template: jobs/templates/jazzy-build-script.yml
         parameters:
           buildScheme: "AzureCommunicationUICalling"

@@ -9,10 +9,8 @@ import AzureCommunicationUICalling
 
 // NOTE: to Enable Server Support Form Submission
 // 1. Deploy the Node.js Server (Located in the Support Form quickstart)
-// 2. Add AlamoFire to the `Podfile` of the demo app.
-//
-//    # Include AlamoFire for use with the User Reported Issue handler
-//    # pod 'Alamofire', '5.8
+// 2. Add the Alamofire package (https://github.com/Alamofire/Alamofire, 5.8 or later)
+//    to the AzureCommunicationUIDemoApp target with Swift Package Manager.
 //
 // 3. Configure <TICKET_SERVER_URL>
 // 4. Change the following to `$if true`

@@ -4,6 +4,8 @@
 //
 
 import AzureCommunicationCommon
+import Combine
+import Foundation
 
 class TypingParticipantsViewModel: ObservableObject {
     private let logger: Logger

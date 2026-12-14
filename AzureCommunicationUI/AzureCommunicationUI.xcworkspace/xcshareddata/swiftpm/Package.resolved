@@ -1,5 +1,5 @@
 {
-  "originHash" : "01d9bc16e5f766179dd2dcd28943bbc759379ccaddb649312dda70551ee05c08",
+  "originHash" : "3403f2af3c774ac85ac35950a6106d5be4f849df140cdd5cc3409e947eeff910",
   "pins" : [
     {
       "identity" : "fluentui-apple",
@@ -35,6 +35,15 @@
       "state" : {
         "revision" : "331e67288b97c865e08fb4a07e45c586df949a8e",
         "version" : "1.0.0-beta.16"
+      }
+    },
+    {
+      "identity" : "trouter-client-ios",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/microsoft/trouter-client-ios.git",
+      "state" : {
+        "revision" : "cc4bfbf46b2ab40205a1f4449eab0bf79a1ac605",
+        "version" : "0.2.0"
       }
     }
   ],
