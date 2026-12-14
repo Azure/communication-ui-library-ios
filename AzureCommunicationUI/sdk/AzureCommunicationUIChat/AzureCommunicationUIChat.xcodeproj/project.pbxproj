@@ -972,10 +972,10 @@
 			);
 			mainGroup = 50CB81B828C26E0B00680566;
 			packageReferences = (
-				D5B747602DDB23C2AC5D6D13 /* XCRemoteSwiftPackageReference "SwiftPM-AzureCommunicationChat" */,
 				F00093775183814AB893F8DB /* XCRemoteSwiftPackageReference "SwiftPM-AzureCommunicationCommon" */,
 				AEC5AF0154AD7819A648A322 /* XCRemoteSwiftPackageReference "SwiftPM-AzureCore" */,
 				2831A2D0A9B126F87CF7AC00 /* XCRemoteSwiftPackageReference "fluentui-apple" */,
+				302846D2D09390F57971C19F /* XCLocalSwiftPackageReference "AzureCommunicationChat" */,
 			);
 			productRefGroup = 50CB81C328C26E0C00680566 /* Products */;
 			projectDirPath = "";
@@ -1484,6 +1484,13 @@
 		};
 /* End XCConfigurationList section */
 
+/* Begin XCLocalSwiftPackageReference section */
+		302846D2D09390F57971C19F /* XCLocalSwiftPackageReference "AzureCommunicationChat" */ = {
+			isa = XCLocalSwiftPackageReference;
+			relativePath = Vendor/AzureCommunicationChat;
+		};
+/* End XCLocalSwiftPackageReference section */
+
 /* Begin XCRemoteSwiftPackageReference section */
 		2831A2D0A9B126F87CF7AC00 /* XCRemoteSwiftPackageReference "fluentui-apple" */ = {
 			isa = XCRemoteSwiftPackageReference;
@@ -1499,14 +1506,6 @@
 			requirement = {
 				kind = exactVersion;
 				version = "1.0.0-beta.16";
-			};
-		};
-		D5B747602DDB23C2AC5D6D13 /* XCRemoteSwiftPackageReference "SwiftPM-AzureCommunicationChat" */ = {
-			isa = XCRemoteSwiftPackageReference;
-			repositoryURL = "https://github.com/Azure/SwiftPM-AzureCommunicationChat.git";
-			requirement = {
-				kind = exactVersion;
-				version = 1.3.7;
 			};
 		};
 		F00093775183814AB893F8DB /* XCRemoteSwiftPackageReference "SwiftPM-AzureCommunicationCommon" */ = {
@@ -1532,7 +1531,7 @@
 		};
 		A16F73E27E67A4A5F51EAA24 /* AzureCommunicationChat */ = {
 			isa = XCSwiftPackageProductDependency;
-			package = D5B747602DDB23C2AC5D6D13 /* XCRemoteSwiftPackageReference "SwiftPM-AzureCommunicationChat" */;
+			package = 302846D2D09390F57971C19F /* XCLocalSwiftPackageReference "AzureCommunicationChat" */;
 			productName = AzureCommunicationChat;
 		};
 		BEC218DAAD3E28EFDEB11861 /* FluentUI */ = {

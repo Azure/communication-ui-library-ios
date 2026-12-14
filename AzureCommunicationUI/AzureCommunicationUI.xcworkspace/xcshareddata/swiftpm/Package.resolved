@@ -1,5 +1,5 @@
 {
-  "originHash" : "87e148378174e3139ca7d5a2cb20be7f0de5016257bf647e3ad0dc828fe88c24",
+  "originHash" : "6f42141caa7f703809039783b9a88dddf82f5b5eb90ac8b428cfbe21a43d899b",
   "pins" : [
     {
       "identity" : "fluentui-apple",
@@ -17,15 +17,6 @@
       "state" : {
         "revision" : "a02f648d808539e1e4fe2228040c71ea148d6f4b",
         "version" : "3.0.1"
-      }
-    },
-    {
-      "identity" : "swiftpm-azurecommunicationchat",
-      "kind" : "remoteSourceControl",
-      "location" : "https://github.com/Azure/SwiftPM-AzureCommunicationChat.git",
-      "state" : {
-        "revision" : "f368c89f007aeffebb860decdd5dd1269587e19f",
-        "version" : "1.3.7"
       }
     },
     {
